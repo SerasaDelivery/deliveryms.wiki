@@ -3,3 +3,5 @@
 * Chamada: dbo.listgetat('@lista', '@delimitador', @posicao)
 
 # listfirst
+* Objetivo: Retorna o primeiro item da @lista baseado no delimitador definido no @delimitador
+* Chamada: dbo.listfirst('@lista', '@delimitador')
