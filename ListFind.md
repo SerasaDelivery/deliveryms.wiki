@@ -1,4 +1,4 @@
-* **Objetivo:** Retorna a posição do @item em função do @delimitador definido para uma @lista.
+* **Objetivo:** Retorna a posição em uma @lista de um @item em função do @delimitador definido.
 
 * **Chamada:** dbo.ListFind('@lista', '@delimitador', '@item')
 
