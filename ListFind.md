@@ -4,7 +4,6 @@
 
 * **Exemplos:** 
 ```SQL
-Select dbo.ListFind('5510/5511/5512/5513', '/', '5511');
-Resultado: 2
+Select dbo.ListFind('5510/5511/5512/5513', '/', '5511'); --Resultado: 2
 
 ## Arrumar casos com espaço (' ')
