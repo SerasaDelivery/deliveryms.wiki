@@ -1,4 +1,4 @@
-* **Objetivo:** Retorna a informação na posição @posicao da @lista em função do delimitador definido no @delimitador
+* **Objetivo:** Retorna a informação na @posicao da @lista em função do @delimitador definido.
 
 * **Chamada:** dbo.listgetat('@lista', '@delimitador', @posicao)
 
