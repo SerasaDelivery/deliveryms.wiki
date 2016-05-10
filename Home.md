@@ -8,6 +8,8 @@
 
 - [ListLast](ListLast)
 
+- [ListLen](ListLen)
+
 - [ListSetAt](ListSetAt)
 
 - [ListSort](ListSort)
