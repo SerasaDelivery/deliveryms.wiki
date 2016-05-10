@@ -4,6 +4,8 @@
 
 - [ListGetAt](ListGetAt)
 
+- [ListLast](ListLast)
+
 - [ListSetAt](ListSetAt)
 
 - [RemoveZeros](RemoveZeros)
