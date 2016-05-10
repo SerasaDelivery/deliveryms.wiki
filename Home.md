@@ -10,4 +10,6 @@
 
 - [ListSetAt](ListSetAt)
 
+- [ListSort](ListSort)
+
 - [RemoveZeros](RemoveZeros)
