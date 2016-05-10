@@ -5,4 +5,5 @@
 * **Exemplos:** 
 ```SQL
 Select dbo.ListFirst('2015-2154/21653241/5489 5412', '/');
+Resultado: 2015-2154
 
