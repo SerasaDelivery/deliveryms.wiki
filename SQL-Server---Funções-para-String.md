@@ -1,5 +1,3 @@
-Funções para Lidar com Listas no SQL Server
-
-ListGetAt
+# Funções para Lidar com Listas no SQL Server
 
 - [ListGetAt](ListGetAt)
