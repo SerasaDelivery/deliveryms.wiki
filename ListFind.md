@@ -7,4 +7,7 @@
 Select dbo.ListFind('5510/5511/5512/5513', '/', '5511');
 Resultado: 2
 
+Select dbo.ListFind('Av. Macaia. Mirim, Apto. 25, Bl. 35', '.', 'Mirim, Apto');
+Resultado: 3
+
 ## Arrumar casos com espaço (' ')
