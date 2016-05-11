@@ -9,5 +9,3 @@ Resultado: 2
 
 Select dbo.ListFind('Av. Macaia. Mirim, Apto. 25, Bl. 35', '.', 'Mirim, Apto');
 Resultado: 3
-
-## Arrumar casos com espaço (' ')
