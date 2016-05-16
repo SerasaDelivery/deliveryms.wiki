@@ -15,3 +15,9 @@
 - [ListSort](ListSort)
 
 - [RemoveZeros](RemoveZeros)
+
+- *[RemoverCharsEspeciais](RemoverCharsEspeciais)
+- *[Translate](Translate)
+- *[CalculaScore](CalculaScore)
+- *[RemoveEspacos](RemoveEspacos)
+
