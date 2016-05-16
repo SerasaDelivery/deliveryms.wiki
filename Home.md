@@ -18,7 +18,10 @@
 
 
 - *[RemoverCharsEspeciais](RemoverCharsEspeciais)
+
 - *[Translate](Translate)
+
 - *[CalculaScore](CalculaScore)
+
 - *[RemoveEspacos](RemoveEspacos)
 
