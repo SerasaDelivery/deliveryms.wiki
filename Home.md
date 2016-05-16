@@ -16,12 +16,11 @@
 
 - [RemoveZeros](RemoveZeros)
 
+- **[RemoverCharsEspeciais](RemoverCharsEspeciais)
 
-- *[RemoverCharsEspeciais](RemoverCharsEspeciais)
+- **[Translate](Translate)
 
-- *[Translate](Translate)
+- **[CalculaScore](CalculaScore)
 
-- *[CalculaScore](CalculaScore)
-
-- *[RemoveEspacos](RemoveEspacos)
+- **[RemoveEspacos](RemoveEspacos)
 
