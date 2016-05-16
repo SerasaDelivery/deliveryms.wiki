@@ -1,11 +1,11 @@
 * **Objetivo:** Retorna a informação da @lista substituindo informações conforme @substituircharordem por @substituirporcharordem seguindo a mesma ordem.
 
-* **Chamada:** dbo.Translate('@lista', '@substituircharordem', @substituirporcharordem)
+* **Chamada:** dbo.Translate('@lista', '@substituircharordem', '@substituirporcharordem')
 
 * **Exemplos:** 
 ```SQL
-Select dbo.Translate('2015-2154/21653241/5489 5412', '/', 1);
+Select dbo.Translate('Av. Macaia Mirim, Bl. 2 Apot!asd', '!asd', '');
 Resultado: 
 
-Select dbo.Translate('2015-2154/21653241/5489 5412', '/', 2);
+Select dbo.Translate('Rodrigo Nas.foplmnto da Silva Sauro', '.foplm', 'cime');
 Resultado: 
