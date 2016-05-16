@@ -1,5 +1,7 @@
 # SQL Server - Funções para Lidar com Listas
 
+- **[CalculaScore](CalculaScore)**
+
 - [ListFind](ListFind)
 
 - [ListFirst](ListFirst)
@@ -17,8 +19,6 @@
 - [RemoveZeros](RemoveZeros)
 
 - **[Translate](Translate)**
-
-- **[CalculaScore](CalculaScore)**
 
 - **[RemoveEspacos](RemoveEspacos)**
 
