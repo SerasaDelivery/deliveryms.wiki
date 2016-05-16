@@ -12,9 +12,9 @@
 
 - [ListSort](ListSort)
 
-- [RemoveZeros](RemoveZeros)
-
 - **[RemoverCharsEspeciais](RemoverCharsEspeciais)**
+
+- [RemoveZeros](RemoveZeros)
 
 - **[Translate](Translate)**
 
