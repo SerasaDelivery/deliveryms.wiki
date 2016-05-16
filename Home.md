@@ -14,11 +14,11 @@
 
 - [ListSort](ListSort)
 
+- **[RemoveEspacos](RemoveEspacos)**
+
 - **[RemoverCharsEspeciais](RemoverCharsEspeciais)**
 
 - [RemoveZeros](RemoveZeros)
 
 - **[Translate](Translate)**
-
-- **[RemoveEspacos](RemoveEspacos)**
 
