@@ -5,7 +5,7 @@
 * **Exemplos:** 
 ```SQL
 Select dbo.RemoveEspacos('  Av.   Macaia     Mirim,  89     Apto. 2315');
-Resultado: 
+Resultado: ' Av. Macaia Mirim, 89 Apto. 2315'
 
 Select dbo.RemoveEspacos('Rodrigo   Nascimento  da     Silva Sauro');
-Resultado: 
+Resultado: 'Rodrigo Nascimento da Silva Sauro'
