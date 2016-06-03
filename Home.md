@@ -14,7 +14,7 @@
 
 - [RemoveEspacos](RemoveEspacos)
 
-- **[RemoverCharsEspeciais](RemoverCharsEspeciais)**
+- [RemoverCharsEspeciais](RemoverCharsEspeciais)
 
 - [RemoveZeros](RemoveZeros)
 
