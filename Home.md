@@ -18,5 +18,5 @@
 
 - [RemoveZeros](RemoveZeros)
 
-- **[Translate](Translate)**
+- [Translate](Translate)
 
