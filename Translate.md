@@ -5,7 +5,7 @@
 * **Exemplos:** 
 ```SQL
 Select dbo.Translate('Av. Macaia Mirim, Bl. 2 Apot!asd', '!asd', '');
-Resultado: 
+Resultado: 'Av. Mci Mirim, Bl. 2 Apot'
 
 Select dbo.Translate('Rodrigo Nas.foplmnto da Silva Sauro', '.foplm', 'cime');
-Resultado: 
+Resultado: 'Rmdrigm Nascimentm da Siva Saurm'
