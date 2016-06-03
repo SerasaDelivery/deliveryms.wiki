@@ -5,7 +5,7 @@
 * **Exemplos:** 
 ```SQL
 Select dbo.ListSort('654,876,987,765', ',', 'ASC');
-Resultado: 654,765,876,987
+Resultado: '654,765,876,987'
 
 Select dbo.ListSort('654,876,987,765', ',', 'DESC');
-Resultado: 987,876,765,654
+Resultado: '987,876,765,654'
