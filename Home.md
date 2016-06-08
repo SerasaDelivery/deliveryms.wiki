@@ -16,9 +16,8 @@
 
 - [RemoverCharsEspeciais](RemoverCharsEspeciais)
 
+- [RemoverLetras](RemoverLetras)
+
 - [RemoveZeros](RemoveZeros)
 
 - [Translate](Translate)
-
-- [RemoverLetras](RemoverLetras)
-
