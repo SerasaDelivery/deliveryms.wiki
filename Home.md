@@ -20,3 +20,5 @@
 
 - [Translate](Translate)
 
+- [RemoverLetras](RemoverLetras)
+
