@@ -18,6 +18,6 @@
 
 - [RemoverLetras](RemoverLetras)
 
-- [RemoverZeros](RemoveZeros)
+- [RemoverZeros](RemoverZeros)
 
 - [Translate](Translate)
