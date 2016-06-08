@@ -12,7 +12,7 @@
 
 - [ListSort](ListSort)
 
-- [RemoveEspacos](RemoveEspacos)
+- [RemoverEspacos](RemoverEspacos)
 
 - [RemoverCharsEspeciais](RemoverCharsEspeciais)
 
