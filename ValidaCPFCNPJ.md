@@ -1,4 +1,4 @@
-* **Objetivo:** Retorna se o documento é válido além de dizer se é PF ou PJ, no caso, basta passar o @documento na função.
+* **Objetivo:** Retorna se o documento é considerado 'PF', 'PJ', 'PFPJ' ou 'NN' (inválido), no caso, basta passar o @documento na função.
 
 * **Chamada:** dbo.ValidaCPFCNPJ('@documento')
 
