@@ -12,6 +12,8 @@
 
 - [ListSort](ListSort)
 
+- [PadronizarZeros](PadronizarZeros)
+
 - [RemoverEspacos](RemoverEspacos)
 
 - [RemoverCharsEspeciais](RemoverCharsEspeciais)
