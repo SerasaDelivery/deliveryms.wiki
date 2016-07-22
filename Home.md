@@ -23,3 +23,5 @@
 - [RemoverZeros](RemoverZeros)
 
 - [Translate](Translate)
+
+- [ValidaCPFCNPJ](ValidaCPFCNPJ)
